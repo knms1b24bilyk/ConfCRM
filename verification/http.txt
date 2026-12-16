@@ -1,0 +1,3 @@
+Демо створено: /events/1/. Користувачі: organizer, desk.
+PASS: local launch, HTTP routes, static CSS, two logins, form/CSRF, Unicode search, role boundaries, check-in, public program and CSV.
+CSV: registrations=5, confirmed=4, attended=2, attendance=50.0%.

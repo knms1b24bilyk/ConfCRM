@@ -1,0 +1,5 @@
+0f63da2 Document scope, Windows setup and safe upgrades
+ec641bd Complete conference workflows and add regression coverage
+15f9800 docs: record installation and defense walkthrough
+7257446 test: verify business rules and add repeatable demo data
+0011aaf feat: implement conference CRM workflow and workspace

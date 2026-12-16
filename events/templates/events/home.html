@@ -1,0 +1,4 @@
+{% extends 'events/base.html' %}{% block content %}
+<section class="hero"><p class="tag">КОНФЕРЕНЦІЇ</p><h1>Від заявки<br>до програми.</h1><p>Подайте заявку на участь або перегляньте програму конференції.</p></section>
+<h2>Доступні події</h2><div class="grid">{% for e in events %}<article class="card"><p class="tag">{{ e.start_at|date:'d.m.Y' }} · {{ e.venue }}</p><h3>{{ e.title }}</h3><a class="button" href="{% url 'public' e.pk %}">Сторінка події</a></article>{% empty %}<p>Поки немає відкритих подій.</p>{% endfor %}</div>
+{% endblock %}

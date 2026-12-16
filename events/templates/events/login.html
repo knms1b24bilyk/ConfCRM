@@ -1,0 +1,1 @@
+{% extends 'events/base.html' %}{% block content %}<div class="flow"><p class="tag">РОБОЧИЙ ПРОСТІР</p><h1>Вхід у кабінет</h1><form class="card" method="post">{% csrf_token %}{{ form.as_p }}<input type="hidden" name="next" value="{{ next }}"><button class="button">Увійти</button></form></div>{% endblock %}

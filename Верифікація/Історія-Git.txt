@@ -1,0 +1,3 @@
+15f9800 (HEAD -> main, tag: practice-week-3) docs: record installation and defense walkthrough
+7257446 test: verify business rules and add repeatable demo data
+0011aaf (tag: practice-week-2) feat: implement conference CRM workflow and workspace

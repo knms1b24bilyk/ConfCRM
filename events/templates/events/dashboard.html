@@ -1,0 +1,3 @@
+{% extends 'events/base.html' %}{% block content %}<p class="tag">РОБОЧИЙ ПРОСТІР</p><h1>Мої конференції</h1>
+{% if can_create %}<p><a class="button" href="{% url 'new' %}">Створити конференцію</a></p>{% endif %}
+<div class="grid">{% for m in memberships %}<article class="card"><p class="tag">{{ m.get_role_display }}</p><h3>{{ m.conference }}</h3><p>{{ m.conference.venue }}</p><a class="button" href="{% url 'workspace' m.conference_id %}">Відкрити</a></article>{% empty %}<p>Вас ще не призначили на конференцію.</p>{% endfor %}</div>{% endblock %}

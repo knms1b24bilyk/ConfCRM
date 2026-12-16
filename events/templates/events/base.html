@@ -1,0 +1,7 @@
+{% load static %}<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block title %}ConfCRM{% endblock %}</title><link rel="stylesheet" href="{% static 'events/main.css' %}"></head>
+<body><header class="bar"><div class="frame nav"><a class="brand" href="{% url 'home' %}"><span>CF</span> ConfCRM</a>
+<nav><a href="{% url 'home' %}">Події</a>{% if user.is_authenticated %}<a href="{% url 'dashboard' %}">Кабінет</a><form class="inline" action="{% url 'logout' %}" method="post">{% csrf_token %}<button class="ghost">Вийти</button></form>{% else %}<a class="button small" href="{% url 'login' %}">Увійти</a>{% endif %}</nav></div></header>
+<main class="frame">{% for m in messages %}<div class="notice {{ m.tags }}" role="status">{{ m }}</div>{% endfor %}{% block content %}{% endblock %}</main>
+<footer class="frame">ConfCRM <span>Навчальний MVP • демонстраційний режим</span></footer></body></html>

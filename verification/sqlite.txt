@@ -1,0 +1,62 @@
+System check identified no issues (0 silenced).
+No changes detected
+Creating test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
+Found 26 test(s).
+Operations to perform:
+  Synchronize unmigrated apps: messages, staticfiles
+  Apply all migrations: auth, contenttypes, events, sessions
+Synchronizing apps without migrations:
+  Creating tables...
+    Running deferred SQL...
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0001_initial... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying events.0001_initial... OK
+  Applying events.0002_talk_decision_note... OK
+  Applying events.0003_contact_search_name... OK
+  Applying sessions.0001_initial...test_adjacent_intervals_allowed (events.tests.CRMSmoke.test_adjacent_intervals_allowed) ... ok
+test_browser_workspace_and_event_scope (events.tests.CRMSmoke.test_browser_workspace_and_event_scope) ... ok
+test_checkin_requires_confirmation_and_is_idempotent (events.tests.CRMSmoke.test_checkin_requires_confirmation_and_is_idempotent) ... ok
+test_csrf_required_on_public_registration (events.tests.CRMSmoke.test_csrf_required_on_public_registration) ... ok
+test_desk_has_no_notes_no_review_no_export (events.tests.CRMSmoke.test_desk_has_no_notes_no_review_no_export) ... ok
+test_duplicate_registration_database_constraint (events.tests.CRMSmoke.test_duplicate_registration_database_constraint) ... ok
+test_other_speaker_other_room_allowed (events.tests.CRMSmoke.test_other_speaker_other_room_allowed) ... ok
+test_public_registration_email_normalization_and_duplicate (events.tests.CRMSmoke.test_public_registration_email_normalization_and_duplicate) ... ok
+test_public_schedule_published_and_rejected_talk_removed (events.tests.CRMSmoke.test_public_schedule_published_and_rejected_talk_removed) ... ok
+test_registration_closed_after_deadline (events.tests.CRMSmoke.test_registration_closed_after_deadline) ... ok
+test_room_overlap_rejected (events.tests.CRMSmoke.test_room_overlap_rejected) ... ok
+test_schedule_form_and_csv_permission (events.tests.CRMSmoke.test_schedule_form_and_csv_permission) ... ok
+test_speaker_application_requires_title_and_abstract (events.tests.CRMSmoke.test_speaker_application_requires_title_and_abstract) ... ok
+test_speaker_overlap_in_different_rooms_rejected (events.tests.CRMSmoke.test_speaker_overlap_in_different_rooms_rejected) ... ok
+test_unapproved_talk_cannot_be_scheduled (events.tests.CRMSmoke.test_unapproved_talk_cannot_be_scheduled) ... ok
+test_wrong_room_and_time_rejected (events.tests.CRMSmoke.test_wrong_room_and_time_rejected) ... ok
+test_demo_refuses_existing_database_without_touching_staff (events.tests.FinalRegression.test_demo_refuses_existing_database_without_touching_staff) ... ok
+test_edit_keeps_slots_in_bounds (events.tests.FinalRegression.test_edit_keeps_slots_in_bounds) ... ok
+test_expired_event_cannot_be_opened_on_create (events.tests.FinalRegression.test_expired_event_cannot_be_opened_on_create) ... ok
+test_history_visibility_by_conference_and_role (events.tests.FinalRegression.test_history_visibility_by_conference_and_role) ... ok
+test_remove_last_slot_unpublishes_and_bad_id_is_404 (events.tests.FinalRegression.test_remove_last_slot_unpublishes_and_bad_id_is_404) ... ok
+test_review_reason_remains_private_and_unpublishes_only_slot (events.tests.FinalRegression.test_review_reason_remains_private_and_unpublishes_only_slot) ... ok
+test_shared_contact_edit_requires_organizer_in_all_events (events.tests.FinalRegression.test_shared_contact_edit_requires_organizer_in_all_events) ... ok
+test_state_is_idempotent (events.tests.FinalRegression.test_state_is_idempotent) ... ok
+test_team_permissions_scope_and_self_protection (events.tests.FinalRegression.test_team_permissions_scope_and_self_protection) ... ok
+test_unicode_search_filters_and_pagination (events.tests.FinalRegression.test_unicode_search_filters_and_pagination) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.369s
+
+OK
+Destroying test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
+ OK
+System check identified no issues (0 silenced).

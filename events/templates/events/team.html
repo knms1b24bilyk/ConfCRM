@@ -1,0 +1,12 @@
+{% extends 'events/base.html' %}
+{% block title %}Команда · ConfCRM{% endblock %}
+{% block content %}
+<p><a href="{% url 'workspace' event.pk %}">← До конференції</a></p>
+<p class="tag">{{ event.title }}</p><h1>Команда конференції</h1>
+<div class="grid"><section class="card"><h2>Призначити роль</h2>
+<p>Вкажи логін наявного активного працівника. Роль діє лише в цій конференції.</p>
+<form method="post">{% csrf_token %}{{ form.as_p }}<button>Зберегти роль</button></form></section>
+<section class="card"><h2>Поточний доступ</h2>
+{% for member in members %}<div class="actions compact"><strong>{{ member.user.get_username }}</strong> · {{ member.get_role_display }}
+{% if member.user_id != user.pk %}<form method="post">{% csrf_token %}<input type="hidden" name="member" value="{{ member.pk }}"><button class="ghost small" name="action" value="remove">Вилучити доступ</button></form>{% endif %}</div>{% endfor %}</section></div>
+{% endblock %}

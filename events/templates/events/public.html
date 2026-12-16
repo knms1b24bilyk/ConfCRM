@@ -1,0 +1,7 @@
+{% extends 'events/base.html' %}{% block content %}
+<section class="hero"><p class="tag">{{ event.start_at|date:"d.m.Y" }} · {{ event.venue }}</p><h1>{{ event.title }}</h1>
+<p>{{ event.start_at|date:"d.m.Y H:i" }} – {{ event.end_at|date:"d.m.Y H:i" }} · Київський час</p>
+{% if opened %}<a class="button" href="{% url 'apply' event.pk %}">Подати заявку</a><small>До {{ event.deadline|date:"d.m.Y H:i" }}</small>{% endif %}</section>
+<h2>Програма</h2>{% if event.published %}<div class="table"><table><thead><tr><th>Час</th><th>Доповідь</th><th>Доповідач</th><th>Зал</th></tr></thead><tbody>
+{% for row in slots %}<tr><td>{{ row.start_at|date:"d.m H:i" }} – {{ row.end_at|date:"H:i" }}</td><td>{{ row.talk.title }}</td><td>{{ row.talk.registration.contact.name }}</td><td>{{ row.room.name }}</td></tr>{% empty %}<tr><td colspan="4">Немає запланованих виступів.</td></tr>{% endfor %}</tbody></table></div>{% else %}<p>Програму ще не оприлюднено.</p>{% endif %}
+{% endblock %}
